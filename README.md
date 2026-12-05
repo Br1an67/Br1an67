@@ -77,15 +77,15 @@
 
 <!-- CONTRIBUTIONS:START -->
 <p align="center">
-  <img src="/metrics.plugin.contributions.svg?v=1796389124" alt="Top Contributed Repos" />
+  <img src="/metrics.plugin.contributions.svg?v=1796450596" alt="Top Contributed Repos" />
 </p>
 
 <details>
-<summary>Show more (51 repositories)</summary>
+<summary>Show more (52 repositories)</summary>
 
 | Repository | Stars | Language | Description |
 |:---|:---:|:---:|:---|
-| [**mem0ai/mem0**](https://github.com/mem0ai/mem0) | 70.0k | Python | The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that… |
+| [**mem0ai/mem0**](https://github.com/mem0ai/mem0) | 70.1k | Python | The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that… |
 | [**run-llama/llama_index**](https://github.com/run-llama/llama_index) | 53.1k | Python | LlamaIndex is the document processing platform for AI |
 | [**agno-agi/agno**](https://github.com/agno-agi/agno) | 43.4k | Python | The self-managing agent platform |
 | [**HKUDS/LightRAG**](https://github.com/HKUDS/LightRAG) | 41.0k | Python | [EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation |
@@ -95,13 +95,13 @@
 | [**OpenBMB/ChatDev**](https://github.com/OpenBMB/ChatDev) | 34.9k | Python | ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration |
 | [**QwenLM/qwen-code**](https://github.com/QwenLM/qwen-code) | 31.1k | TypeScript | An open-source AI coding agent that lives in your terminal. |
 | [**assafelovic/gpt-researcher**](https://github.com/assafelovic/gpt-researcher) | 31.1k | Python | An autonomous agent that conducts deep research on any data using any LLM providers |
-| [**pydantic/pydantic**](https://github.com/pydantic/pydantic) | 29.8k | Python | Data validation using Python type hints |
+| [**pydantic/pydantic**](https://github.com/pydantic/pydantic) | 29.9k | Python | Data validation using Python type hints |
 | [**authelia/authelia**](https://github.com/authelia/authelia) | 29.8k | Go | The Single Sign-On Multi-Factor portal for web apps. OpenID Certified™ and Post-Quantum Cryptograph… |
 | [**celery/celery**](https://github.com/celery/celery) | 29.3k | Python | Distributed Task Queue (development branch) |
 | [**Kilo-Org/kilocode**](https://github.com/Kilo-Org/kilocode) | 28.2k | TypeScript | Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most… |
 | [**Fosowl/agenticSeek**](https://github.com/Fosowl/agenticSeek) | 27.7k | Python | Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browse… |
 | [**deepset-ai/haystack**](https://github.com/deepset-ai/haystack) | 27.2k | Python | Open-source AI orchestration framework for building context-engineered, production-ready LLM applic… |
-| [**super-productivity/super-productivity**](https://github.com/super-productivity/super-productivity) | 24.3k | TypeScript | A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and… |
+| [**super-productivity/super-productivity**](https://github.com/super-productivity/super-productivity) | 24.4k | TypeScript | A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and… |
 | [**PrefectHQ/prefect**](https://github.com/PrefectHQ/prefect) | 24.3k | Python | Prefect is a workflow orchestration framework for building resilient data pipelines in Python. |
 | [**onnx/onnx**](https://github.com/onnx/onnx) | 21.8k | Python | Open standard for machine learning interoperability |
 | [**confident-ai/deepeval**](https://github.com/confident-ai/deepeval) | 19.9k | Python | The LLM Evaluation Framework |
@@ -133,6 +133,7 @@
 | [**tortoise/tortoise-orm**](https://github.com/tortoise/tortoise-orm) | 5.6k | Python | Familiar asyncio ORM for python, built with relations in mind |
 | [**ag2ai/faststream**](https://github.com/ag2ai/faststream) | 5.4k | Python | Asynchronous Python framework for event-driven services. A thin client for Kafka, RabbitMQ, NATS, R… |
 | [**strawberry-graphql/strawberry**](https://github.com/strawberry-graphql/strawberry) | 4.7k | Python | A GraphQL library for Python that leverages type annotations 🍓 |
+| [**pydantic/logfire**](https://github.com/pydantic/logfire) | 4.6k | Python | AI observability platform for production LLM and agent systems. |
 | [**anc95/ChatGPT-CodeReview**](https://github.com/anc95/ChatGPT-CodeReview) | 4.5k | JavaScript | 🐥 A code review bot powered by ChatGPT |
 | [**langfuse/langfuse-python**](https://github.com/langfuse/langfuse-python) | 525 | Python | 🪢 Langfuse Python SDK |
 | [**deepset-ai/haystack-core-integrations**](https://github.com/deepset-ai/haystack-core-integrations) | 213 | Python | Additional packages (components, document stores and the likes) to extend the capabilities of Hayst… |
