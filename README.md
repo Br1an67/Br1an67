@@ -77,7 +77,7 @@
 
 <!-- CONTRIBUTIONS:START -->
 <p align="center">
-  <img src="/metrics.plugin.contributions.svg?v=1796450596" alt="Top Contributed Repos" />
+  <img src="/metrics.plugin.contributions.svg?v=1796536325" alt="Top Contributed Repos" />
 </p>
 
 <details>
@@ -86,12 +86,12 @@
 | Repository | Stars | Language | Description |
 |:---|:---:|:---:|:---|
 | [**mem0ai/mem0**](https://github.com/mem0ai/mem0) | 70.1k | Python | The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that… |
-| [**run-llama/llama_index**](https://github.com/run-llama/llama_index) | 53.1k | Python | LlamaIndex is the document processing platform for AI |
+| [**run-llama/llama_index**](https://github.com/run-llama/llama_index) | 53.2k | Python | LlamaIndex is the document processing platform for AI |
 | [**agno-agi/agno**](https://github.com/agno-agi/agno) | 43.4k | Python | The self-managing agent platform |
 | [**HKUDS/LightRAG**](https://github.com/HKUDS/LightRAG) | 41.0k | Python | [EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation |
 | [**mattermost/mattermost**](https://github.com/mattermost/mattermost) | 39.8k | TypeScript | Mattermost is an open source platform for secure collaboration across the entire software developme… |
 | [**bytedance/UI-TARS-desktop**](https://github.com/bytedance/UI-TARS-desktop) | 39.6k | TypeScript | The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra |
-| [**microsoft/graphrag**](https://github.com/microsoft/graphrag) | 36.8k | Python | A modular graph-based Retrieval-Augmented Generation (RAG) system |
+| [**microsoft/graphrag**](https://github.com/microsoft/graphrag) | 36.9k | Python | A modular graph-based Retrieval-Augmented Generation (RAG) system |
 | [**OpenBMB/ChatDev**](https://github.com/OpenBMB/ChatDev) | 34.9k | Python | ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration |
 | [**QwenLM/qwen-code**](https://github.com/QwenLM/qwen-code) | 31.1k | TypeScript | An open-source AI coding agent that lives in your terminal. |
 | [**assafelovic/gpt-researcher**](https://github.com/assafelovic/gpt-researcher) | 31.1k | Python | An autonomous agent that conducts deep research on any data using any LLM providers |
@@ -135,7 +135,7 @@
 | [**strawberry-graphql/strawberry**](https://github.com/strawberry-graphql/strawberry) | 4.7k | Python | A GraphQL library for Python that leverages type annotations 🍓 |
 | [**pydantic/logfire**](https://github.com/pydantic/logfire) | 4.6k | Python | AI observability platform for production LLM and agent systems. |
 | [**anc95/ChatGPT-CodeReview**](https://github.com/anc95/ChatGPT-CodeReview) | 4.5k | JavaScript | 🐥 A code review bot powered by ChatGPT |
-| [**langfuse/langfuse-python**](https://github.com/langfuse/langfuse-python) | 525 | Python | 🪢 Langfuse Python SDK |
+| [**langfuse/langfuse-python**](https://github.com/langfuse/langfuse-python) | 526 | Python | 🪢 Langfuse Python SDK |
 | [**deepset-ai/haystack-core-integrations**](https://github.com/deepset-ai/haystack-core-integrations) | 213 | Python | Additional packages (components, document stores and the likes) to extend the capabilities of Hayst… |
 
 </details>
