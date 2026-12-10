@@ -77,7 +77,7 @@
 
 <!-- CONTRIBUTIONS:START -->
 <p align="center">
-  <img src="/metrics.plugin.contributions.svg?v=1796809367" alt="Top Contributed Repos" />
+  <img src="/metrics.plugin.contributions.svg?v=1796907690" alt="Top Contributed Repos" />
 </p>
 
 <details>
@@ -87,13 +87,13 @@
 |:---|:---:|:---:|:---|
 | [**mem0ai/mem0**](https://github.com/mem0ai/mem0) | 70.3k | Python | The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that… |
 | [**run-llama/llama_index**](https://github.com/run-llama/llama_index) | 53.2k | Python | LlamaIndex is the document processing platform for AI |
-| [**agno-agi/agno**](https://github.com/agno-agi/agno) | 43.4k | Python | The self-managing agent platform |
+| [**agno-agi/agno**](https://github.com/agno-agi/agno) | 43.5k | Python | The self-managing agent platform |
 | [**HKUDS/LightRAG**](https://github.com/HKUDS/LightRAG) | 41.1k | Python | [EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation |
 | [**mattermost/mattermost**](https://github.com/mattermost/mattermost) | 39.8k | TypeScript | Mattermost is an open source platform for secure collaboration across the entire software developme… |
 | [**bytedance/UI-TARS-desktop**](https://github.com/bytedance/UI-TARS-desktop) | 39.6k | TypeScript | The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra |
 | [**microsoft/graphrag**](https://github.com/microsoft/graphrag) | 37.0k | Python | A modular graph-based Retrieval-Augmented Generation (RAG) system |
-| [**OpenBMB/ChatDev**](https://github.com/OpenBMB/ChatDev) | 34.9k | Python | ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration |
-| [**QwenLM/qwen-code**](https://github.com/QwenLM/qwen-code) | 31.2k | TypeScript | An open-source AI coding agent that lives in your terminal. |
+| [**OpenBMB/ChatDev**](https://github.com/OpenBMB/ChatDev) | 35.0k | Python | ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration |
+| [**QwenLM/qwen-code**](https://github.com/QwenLM/qwen-code) | 31.3k | TypeScript | An open-source AI coding agent that lives in your terminal. |
 | [**assafelovic/gpt-researcher**](https://github.com/assafelovic/gpt-researcher) | 31.1k | Python | An autonomous agent that conducts deep research on any data using any LLM providers |
 | [**pydantic/pydantic**](https://github.com/pydantic/pydantic) | 29.9k | Python | Data validation using Python type hints |
 | [**authelia/authelia**](https://github.com/authelia/authelia) | 29.9k | Go | The Single Sign-On Multi-Factor portal for web apps. OpenID Certified™ and Post-Quantum Cryptograph… |
@@ -104,13 +104,13 @@
 | [**super-productivity/super-productivity**](https://github.com/super-productivity/super-productivity) | 24.5k | TypeScript | A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and… |
 | [**PrefectHQ/prefect**](https://github.com/PrefectHQ/prefect) | 24.3k | Python | Prefect is a workflow orchestration framework for building resilient data pipelines in Python. |
 | [**onnx/onnx**](https://github.com/onnx/onnx) | 21.8k | Python | Open standard for machine learning interoperability |
-| [**confident-ai/deepeval**](https://github.com/confident-ai/deepeval) | 20.1k | Python | The LLM Evaluation Framework |
+| [**confident-ai/deepeval**](https://github.com/confident-ai/deepeval) | 20.2k | Python | The LLM Evaluation Framework |
 | [**conventional-changelog/commitlint**](https://github.com/conventional-changelog/commitlint) | 18.9k | TypeScript | 📓 Lint commit messages |
 | [**VictoriaMetrics/VictoriaMetrics**](https://github.com/VictoriaMetrics/VictoriaMetrics) | 18.4k | Go | VictoriaMetrics: fast, cost-effective monitoring solution and time series database |
 | [**camel-ai/camel**](https://github.com/camel-ai/camel) | 18.1k | Python | 🐫 CAMEL: The first and the best multi-agent framework. Finding the Scaling Law of Agents. https://w… |
 | [**aio-libs/aiohttp**](https://github.com/aio-libs/aiohttp) | 16.6k | Python | Asynchronous HTTP client/server framework for asyncio and Python |
-| [**FlareSolverr/FlareSolverr**](https://github.com/FlareSolverr/FlareSolverr) | 16.4k | Python | Proxy server to bypass Cloudflare protection |
-| [**oauth2-proxy/oauth2-proxy**](https://github.com/oauth2-proxy/oauth2-proxy) | 15.4k | Go | A reverse proxy that provides authentication with Google, Azure, OpenID Connect and many more ident… |
+| [**FlareSolverr/FlareSolverr**](https://github.com/FlareSolverr/FlareSolverr) | 16.5k | Python | Proxy server to bypass Cloudflare protection |
+| [**oauth2-proxy/oauth2-proxy**](https://github.com/oauth2-proxy/oauth2-proxy) | 15.5k | Go | A reverse proxy that provides authentication with Google, Azure, OpenID Connect and many more ident… |
 | [**prowler-cloud/prowler**](https://github.com/prowler-cloud/prowler) | 15.4k | Python | Prowler is the world’s most widely used open-source cloud security platform that automates security… |
 | [**casdoor/casdoor**](https://github.com/casdoor/casdoor) | 15.1k | Go | An open-source Agent-first Identity and Access Management (IAM) /LLM MCP & agent gateway and auth s… |
 | [**Lightning-AI/litgpt**](https://github.com/Lightning-AI/litgpt) | 13.8k | Python | 20+ high-performance LLMs with recipes to pretrain, finetune and deploy at scale. |
@@ -118,7 +118,7 @@
 | [**pypa/pipx**](https://github.com/pypa/pipx) | 13.1k | Python | Install and Run Python Applications in Isolated Environments |
 | [**plankanban/planka**](https://github.com/plankanban/planka) | 12.7k | JavaScript | Elegant open source project tracking. Self-hosted Kanban for teams — free Community edition, with P… |
 | [**Chainlit/chainlit**](https://github.com/Chainlit/chainlit) | 12.5k | Python | Build Conversational AI in minutes ⚡️ |
-| [**data-privacy-stack/presidio**](https://github.com/data-privacy-stack/presidio) | 12.2k | Python | An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) ac… |
+| [**data-privacy-stack/presidio**](https://github.com/data-privacy-stack/presidio) | 12.3k | Python | An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) ac… |
 | [**grafana/pyroscope**](https://github.com/grafana/pyroscope) | 11.8k | Go | Continuous Profiling Platform. Debug performance issues down to a single line of code |
 | [**pwndbg/pwndbg**](https://github.com/pwndbg/pwndbg) | 11.3k | Python | Exploit Development and Reverse Engineering with GDB & LLDB Made Easy |
 | [**ThreeDotsLabs/watermill**](https://github.com/ThreeDotsLabs/watermill) | 10.0k | Go | Building event-driven applications the easy way in Go. |
@@ -135,7 +135,7 @@
 | [**strawberry-graphql/strawberry**](https://github.com/strawberry-graphql/strawberry) | 4.7k | Python | A GraphQL library for Python that leverages type annotations 🍓 |
 | [**pydantic/logfire**](https://github.com/pydantic/logfire) | 4.6k | Python | AI observability platform for production LLM and agent systems. |
 | [**anc95/ChatGPT-CodeReview**](https://github.com/anc95/ChatGPT-CodeReview) | 4.5k | JavaScript | 🐥 A code review bot powered by ChatGPT |
-| [**langfuse/langfuse-python**](https://github.com/langfuse/langfuse-python) | 528 | Python | 🪢 Langfuse Python SDK |
+| [**langfuse/langfuse-python**](https://github.com/langfuse/langfuse-python) | 529 | Python | 🪢 Langfuse Python SDK |
 | [**deepset-ai/haystack-core-integrations**](https://github.com/deepset-ai/haystack-core-integrations) | 213 | Python | Additional packages (components, document stores and the likes) to extend the capabilities of Hayst… |
 
 </details>
