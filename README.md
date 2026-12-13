@@ -77,7 +77,7 @@
 
 <!-- CONTRIBUTIONS:START -->
 <p align="center">
-  <img src="/metrics.plugin.contributions.svg?v=1797082969" alt="Top Contributed Repos" />
+  <img src="/metrics.plugin.contributions.svg?v=1797162241" alt="Top Contributed Repos" />
 </p>
 
 <details>
@@ -116,7 +116,7 @@
 | [**Lightning-AI/litgpt**](https://github.com/Lightning-AI/litgpt) | 13.8k | Python | 20+ high-performance LLMs with recipes to pretrain, finetune and deploy at scale. |
 | [**redis/redis-py**](https://github.com/redis/redis-py) | 13.7k | Python | Redis Python client |
 | [**pypa/pipx**](https://github.com/pypa/pipx) | 13.1k | Python | Install and Run Python Applications in Isolated Environments |
-| [**plankanban/planka**](https://github.com/plankanban/planka) | 12.7k | JavaScript | Elegant open source project tracking. Self-hosted Kanban for teams — free Community edition, with P… |
+| [**plankanban/planka**](https://github.com/plankanban/planka) | 12.8k | JavaScript | Elegant open source project tracking. Self-hosted Kanban for teams — free Community edition, with P… |
 | [**Chainlit/chainlit**](https://github.com/Chainlit/chainlit) | 12.5k | Python | Build Conversational AI in minutes ⚡️ |
 | [**data-privacy-stack/presidio**](https://github.com/data-privacy-stack/presidio) | 12.3k | Python | An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) ac… |
 | [**grafana/pyroscope**](https://github.com/grafana/pyroscope) | 11.8k | Go | Continuous Profiling Platform. Debug performance issues down to a single line of code |
