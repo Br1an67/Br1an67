@@ -77,7 +77,7 @@
 
 <!-- CONTRIBUTIONS:START -->
 <p align="center">
-  <img src="/metrics.plugin.contributions.svg?v=1797566267" alt="Top Contributed Repos" />
+  <img src="/metrics.plugin.contributions.svg?v=1797652434" alt="Top Contributed Repos" />
 </p>
 
 <details>
@@ -93,7 +93,7 @@
 | [**bytedance/UI-TARS-desktop**](https://github.com/bytedance/UI-TARS-desktop) | 39.6k | TypeScript | The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra |
 | [**microsoft/graphrag**](https://github.com/microsoft/graphrag) | 37.1k | Python | A modular graph-based Retrieval-Augmented Generation (RAG) system |
 | [**OpenBMB/ChatDev**](https://github.com/OpenBMB/ChatDev) | 35.0k | Python | ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration |
-| [**QwenLM/qwen-code**](https://github.com/QwenLM/qwen-code) | 31.4k | TypeScript | An open-source AI coding agent that lives in your terminal. |
+| [**QwenLM/qwen-code**](https://github.com/QwenLM/qwen-code) | 31.5k | TypeScript | Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, mu… |
 | [**assafelovic/gpt-researcher**](https://github.com/assafelovic/gpt-researcher) | 31.2k | Python | An autonomous agent that conducts deep research on any data using any LLM providers |
 | [**pydantic/pydantic**](https://github.com/pydantic/pydantic) | 30.0k | Python | Data validation using Python type hints |
 | [**authelia/authelia**](https://github.com/authelia/authelia) | 30.0k | Go | The Single Sign-On Multi-Factor portal for web apps. OpenID Certified™ and Post-Quantum Cryptograph… |
@@ -101,7 +101,7 @@
 | [**Kilo-Org/kilocode**](https://github.com/Kilo-Org/kilocode) | 28.3k | TypeScript | Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most… |
 | [**Fosowl/agenticSeek**](https://github.com/Fosowl/agenticSeek) | 27.8k | Python | Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browse… |
 | [**deepset-ai/haystack**](https://github.com/deepset-ai/haystack) | 27.3k | Python | Open-source AI orchestration framework for building context-engineered, production-ready LLM applic… |
-| [**super-productivity/super-productivity**](https://github.com/super-productivity/super-productivity) | 24.7k | TypeScript | A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and… |
+| [**super-productivity/super-productivity**](https://github.com/super-productivity/super-productivity) | 24.8k | TypeScript | A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and… |
 | [**PrefectHQ/prefect**](https://github.com/PrefectHQ/prefect) | 24.3k | Python | Prefect is a workflow orchestration framework for building resilient data pipelines in Python. |
 | [**onnx/onnx**](https://github.com/onnx/onnx) | 21.9k | Python | Open standard for machine learning interoperability |
 | [**confident-ai/deepeval**](https://github.com/confident-ai/deepeval) | 20.3k | Python | The LLM Evaluation Framework |
@@ -122,7 +122,7 @@
 | [**grafana/pyroscope**](https://github.com/grafana/pyroscope) | 11.8k | Go | Continuous Profiling Platform. Debug performance issues down to a single line of code |
 | [**pwndbg/pwndbg**](https://github.com/pwndbg/pwndbg) | 11.3k | Python | Exploit Development and Reverse Engineering with GDB & LLDB Made Easy |
 | [**ThreeDotsLabs/watermill**](https://github.com/ThreeDotsLabs/watermill) | 10.0k | Go | Building event-driven applications the easy way in Go. |
-| [**pwr-Solaar/Solaar**](https://github.com/pwr-Solaar/Solaar) | 9.6k | Python | Linux device manager for Logitech devices |
+| [**pwr-Solaar/Solaar**](https://github.com/pwr-Solaar/Solaar) | 9.7k | Python | Linux device manager for Logitech devices |
 | [**cadence-workflow/cadence**](https://github.com/cadence-workflow/cadence) | 9.6k | Go | Cadence is a distributed, scalable, durable, and highly available orchestration engine to execute a… |
 | [**pdm-project/pdm**](https://github.com/pdm-project/pdm) | 8.8k | Python | A modern Python package and dependency manager supporting the latest PEP standards |
 | [**litestar-org/litestar**](https://github.com/litestar-org/litestar) | 8.6k | Python | Light, flexible and extensible ASGI framework | Built to scale |
@@ -135,7 +135,7 @@
 | [**strawberry-graphql/strawberry**](https://github.com/strawberry-graphql/strawberry) | 4.7k | Python | A GraphQL library for Python that leverages type annotations 🍓 |
 | [**pydantic/logfire**](https://github.com/pydantic/logfire) | 4.6k | Python | AI observability platform for production LLM and agent systems. |
 | [**anc95/ChatGPT-CodeReview**](https://github.com/anc95/ChatGPT-CodeReview) | 4.5k | JavaScript | 🐥 A code review bot powered by ChatGPT |
-| [**langfuse/langfuse-python**](https://github.com/langfuse/langfuse-python) | 529 | Python | 🪢 Langfuse Python SDK |
+| [**langfuse/langfuse-python**](https://github.com/langfuse/langfuse-python) | 531 | Python | 🪢 Langfuse Python SDK |
 | [**deepset-ai/haystack-core-integrations**](https://github.com/deepset-ai/haystack-core-integrations) | 216 | Python | Additional packages (components, document stores and the likes) to extend the capabilities of Hayst… |
 
 </details>
