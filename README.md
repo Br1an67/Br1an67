@@ -77,7 +77,7 @@
 
 <!-- CONTRIBUTIONS:START -->
 <p align="center">
-  <img src="/metrics.plugin.contributions.svg?v=1797825567" alt="Top Contributed Repos" />
+  <img src="/metrics.plugin.contributions.svg?v=1797917792" alt="Top Contributed Repos" />
 </p>
 
 <details>
@@ -88,7 +88,7 @@
 | [**mem0ai/mem0**](https://github.com/mem0ai/mem0) | 70.8k | Python | The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that… |
 | [**run-llama/llama_index**](https://github.com/run-llama/llama_index) | 53.3k | Python | LlamaIndex is the document processing platform for AI |
 | [**agno-agi/agno**](https://github.com/agno-agi/agno) | 43.6k | Python | The proactive agent platform |
-| [**HKUDS/LightRAG**](https://github.com/HKUDS/LightRAG) | 41.2k | Python | [EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation |
+| [**HKUDS/LightRAG**](https://github.com/HKUDS/LightRAG) | 41.3k | Python | [EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation |
 | [**mattermost/mattermost**](https://github.com/mattermost/mattermost) | 39.9k | TypeScript | Mattermost is an open source platform for secure collaboration across the entire software developme… |
 | [**bytedance/UI-TARS-desktop**](https://github.com/bytedance/UI-TARS-desktop) | 39.6k | TypeScript | The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra |
 | [**microsoft/graphrag**](https://github.com/microsoft/graphrag) | 37.2k | Python | A modular graph-based Retrieval-Augmented Generation (RAG) system |
@@ -107,8 +107,8 @@
 | [**confident-ai/deepeval**](https://github.com/confident-ai/deepeval) | 20.4k | Python | The LLM Evaluation Framework |
 | [**conventional-changelog/commitlint**](https://github.com/conventional-changelog/commitlint) | 18.9k | TypeScript | 📓 Lint commit messages |
 | [**VictoriaMetrics/VictoriaMetrics**](https://github.com/VictoriaMetrics/VictoriaMetrics) | 18.4k | Go | VictoriaMetrics: fast, cost-effective monitoring solution and time series database |
-| [**camel-ai/camel**](https://github.com/camel-ai/camel) | 18.1k | Python | 🐫 CAMEL: The first and the best multi-agent framework. Finding the Scaling Law of Agents. https://w… |
-| [**aio-libs/aiohttp**](https://github.com/aio-libs/aiohttp) | 16.6k | Python | Asynchronous HTTP client/server framework for asyncio and Python |
+| [**camel-ai/camel**](https://github.com/camel-ai/camel) | 18.2k | Python | 🐫 CAMEL: The first and the best multi-agent framework. Finding the Scaling Law of Agents. https://w… |
+| [**aio-libs/aiohttp**](https://github.com/aio-libs/aiohttp) | 16.7k | Python | Asynchronous HTTP client/server framework for asyncio and Python |
 | [**FlareSolverr/FlareSolverr**](https://github.com/FlareSolverr/FlareSolverr) | 16.5k | Python | Proxy server to bypass Cloudflare protection |
 | [**oauth2-proxy/oauth2-proxy**](https://github.com/oauth2-proxy/oauth2-proxy) | 15.5k | Go | A reverse proxy that provides authentication with Google, Azure, OpenID Connect and many more ident… |
 | [**prowler-cloud/prowler**](https://github.com/prowler-cloud/prowler) | 15.5k | Python | Prowler is the world’s most widely used open-source cloud security platform that automates security… |
@@ -130,7 +130,7 @@
 | [**external-secrets/external-secrets**](https://github.com/external-secrets/external-secrets) | 7.0k | Go | External Secrets Operator reads information from a third-party service like AWS Secrets Manager and… |
 | [**nteract/papermill**](https://github.com/nteract/papermill) | 6.5k | Python | 📚 Parameterize, execute, and analyze notebooks |
 | [**kubernetes/kube-state-metrics**](https://github.com/kubernetes/kube-state-metrics) | 6.3k | Go | Add-on agent to generate and expose cluster-level metrics. |
-| [**tortoise/tortoise-orm**](https://github.com/tortoise/tortoise-orm) | 5.7k | Python | Familiar asyncio ORM for python, built with relations in mind |
+| [**tortoise/tortoise-orm**](https://github.com/tortoise/tortoise-orm) | 5.6k | Python | Familiar asyncio ORM for python, built with relations in mind |
 | [**ag2ai/faststream**](https://github.com/ag2ai/faststream) | 5.4k | Python | Asynchronous Python framework for event-driven services. A thin client for Kafka, RabbitMQ, NATS, R… |
 | [**strawberry-graphql/strawberry**](https://github.com/strawberry-graphql/strawberry) | 4.7k | Python | A GraphQL library for Python that leverages type annotations 🍓 |
 | [**pydantic/logfire**](https://github.com/pydantic/logfire) | 4.6k | Python | AI observability platform for production LLM and agent systems. |
