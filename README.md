@@ -77,7 +77,7 @@
 
 <!-- CONTRIBUTIONS:START -->
 <p align="center">
-  <img src="/metrics.plugin.contributions.svg?v=1798001404" alt="Top Contributed Repos" />
+  <img src="/metrics.plugin.contributions.svg?v=1798088104" alt="Top Contributed Repos" />
 </p>
 
 <details>
@@ -95,7 +95,7 @@
 | [**OpenBMB/ChatDev**](https://github.com/OpenBMB/ChatDev) | 35.0k | Python | ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration |
 | [**QwenLM/qwen-code**](https://github.com/QwenLM/qwen-code) | 31.5k | TypeScript | Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, mu… |
 | [**assafelovic/gpt-researcher**](https://github.com/assafelovic/gpt-researcher) | 31.3k | Python | An autonomous agent that conducts deep research on any data using any LLM providers |
-| [**pydantic/pydantic**](https://github.com/pydantic/pydantic) | 30.1k | Python | Data validation using Python type hints |
+| [**pydantic/pydantic**](https://github.com/pydantic/pydantic) | 30.2k | Python | Data validation using Python type hints |
 | [**authelia/authelia**](https://github.com/authelia/authelia) | 30.0k | Go | The Single Sign-On Multi-Factor portal for web apps. OpenID Certified™ and Post-Quantum Cryptograph… |
 | [**celery/celery**](https://github.com/celery/celery) | 29.4k | Python | Distributed Task Queue (development branch) |
 | [**Kilo-Org/kilocode**](https://github.com/Kilo-Org/kilocode) | 28.4k | TypeScript | Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most… |
